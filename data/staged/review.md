@@ -24,6 +24,7 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Mistral AI | 2026-11 | 83,480,900 | Series D | France | AI Infra › Models | possible_duplicate | https://www.eu-startups.com/2026/11/mistral-balzes-ahead-with-an-additional-e100-million-to-their-series-d-by-t-capital/ |
 | Trustly | 2026-11 | 45,195,480 | Undisclosed/Other | Sweden | Fintech › Payments | label_low_confidence, possible_duplicate | https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/ |
 | Pliant | 2026-11 | 167,031,200 | Debt Financing | Germany | Fintech › Payments | possible_duplicate | https://tech.eu/2026/11/24/pliant-secures-over-eur200m-in-debt-financing-to-scale-european-payments-business/ |
+| Synature | 2026-11 | 4,577,159 | Seed | Switzerland | Industry › Public | label_low_confidence | https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/ |
 
 ## Published, but worth a glance
 
@@ -146,3 +147,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Gotmoves | 2026-11 | country unknown |
 | Ranketta | 2026-11 | country unknown |
 | Bcomp | 2026-11 | country read from the text by the AI: check it |
+| ARK Capture Solutions | 2026-11 | country read from the text by the AI: check it |
+| ImmunoKey | 2026-11 | country read from the text by the AI: check it |
+| VVS | 2026-11 | amount not disclosed |

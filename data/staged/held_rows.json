@@ -575,5 +575,36 @@
    "possible_duplicate"
   ],
   "approved": false
+ },
+ {
+  "name": "Synature",
+  "desc": "Animal sound analysis producing biodiversity data for conservation",
+  "month": "2026-11",
+  "country": "Switzerland",
+  "amount": 4577159,
+  "round": "Seed",
+  "investors": "",
+  "sector": "AI and Software",
+  "use": "",
+  "url": "https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/",
+  "category": "Industry",
+  "sub": "Public",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "Animal sound analysis producing biodiversity data for conservation",
+  "blurb_src": "llm",
+  "country_src": "url",
+  "amount_native": 5480000.0,
+  "currency": "EUR",
+  "fx_rate": 0.835248,
+  "fx_final": false,
+  "source_entry": "7dbc8c9cda41c3f2",
+  "issue_date": "2026-11-27",
+  "flags": [
+   "fx_provisional",
+   "label_low_confidence"
+  ],
+  "approved": false
  }
 ]
