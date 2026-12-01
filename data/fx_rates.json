@@ -43,8 +43,5 @@
   "EUR": 0.835248,
   "USD": 0.754707
  },
- "_provisional": [
-  "2026-11:EUR",
-  "2026-11:USD"
- ]
+ "_provisional": []
 }
