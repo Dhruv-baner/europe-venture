@@ -26,6 +26,8 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Pliant | 2026-11 | 167,031,200 | Debt Financing | Germany | Fintech › Payments | possible_duplicate | https://tech.eu/2026/11/24/pliant-secures-over-eur200m-in-debt-financing-to-scale-european-payments-business/ |
 | Synature | 2026-11 | 4,577,159 | Seed | Switzerland | Industry › Public | label_low_confidence | https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/ |
 | Granite | 2026-11 | 1,252,872 | Debt Financing | Denmark | AI Infra › Compute | possible_duplicate | https://tech.eu/2026/11/30/eifo-backs-granite-with-eur15m-to-build-a-more-resilient-european-ai-infrastructure/ |
+| Newtwen | 2026-12 | 6,265,725 | Undisclosed/Other | Italy | Deep Tech › Chips | label_low_confidence | https://tech.eu/2026/12/01/newtwen-secures-eur75m-to-expand-its-twin-fabrica-platform-for-embedded-physical-ai/ |
+| Aries Global | 2026-12 | 382,980,000 | Undisclosed/Other | United Kingdom | Fintech › Payments | label_fallback | https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/ |
 
 ## Published, but worth a glance
 
