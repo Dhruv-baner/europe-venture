@@ -25,6 +25,7 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Trustly | 2026-11 | 45,195,480 | Undisclosed/Other | Sweden | Fintech › Payments | label_low_confidence, possible_duplicate | https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/ |
 | Pliant | 2026-11 | 167,031,200 | Debt Financing | Germany | Fintech › Payments | possible_duplicate | https://tech.eu/2026/11/24/pliant-secures-over-eur200m-in-debt-financing-to-scale-european-payments-business/ |
 | Synature | 2026-11 | 4,577,159 | Seed | Switzerland | Industry › Public | label_low_confidence | https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/ |
+| Granite | 2026-11 | 1,252,872 | Debt Financing | Denmark | AI Infra › Compute | possible_duplicate | https://tech.eu/2026/11/30/eifo-backs-granite-with-eur15m-to-build-a-more-resilient-european-ai-infrastructure/ |
 
 ## Published, but worth a glance
 
@@ -150,3 +151,5 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | ARK Capture Solutions | 2026-11 | country read from the text by the AI: check it |
 | ImmunoKey | 2026-11 | country read from the text by the AI: check it |
 | VVS | 2026-11 | amount not disclosed |
+| Now Vision | 2026-11 | country read from the text by the AI: check it |
+| BugBiome | 2026-11 | country read from the text by the AI: check it |

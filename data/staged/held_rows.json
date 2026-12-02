@@ -606,5 +606,35 @@
    "label_low_confidence"
   ],
   "approved": false
+ },
+ {
+  "name": "Granite",
+  "desc": "Cloud infrastructure for running AI agents across Europe",
+  "month": "2026-11",
+  "country": "Denmark",
+  "amount": 1252872,
+  "round": "Debt Financing",
+  "investors": "EIFO",
+  "sector": "AI and Software",
+  "use": "",
+  "url": "https://tech.eu/2026/11/30/eifo-backs-granite-with-eur15m-to-build-a-more-resilient-european-ai-infrastructure/",
+  "category": "AI Infra",
+  "sub": "Compute",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "Cloud infrastructure for running AI agents across Europe",
+  "blurb_src": "llm",
+  "country_src": "text",
+  "amount_native": 1500000.0,
+  "currency": "EUR",
+  "fx_rate": 0.835248,
+  "fx_final": true,
+  "source_entry": "2279f0c5b8bd0544",
+  "issue_date": "2026-12-01",
+  "flags": [
+   "possible_duplicate"
+  ],
+  "approved": false
  }
 ]
