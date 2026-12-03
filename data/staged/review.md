@@ -28,6 +28,11 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Granite | 2026-11 | 1,252,872 | Debt Financing | Denmark | AI Infra › Compute | possible_duplicate | https://tech.eu/2026/11/30/eifo-backs-granite-with-eur15m-to-build-a-more-resilient-european-ai-infrastructure/ |
 | Newtwen | 2026-12 | 6,265,725 | Undisclosed/Other | Italy | Deep Tech › Chips | label_low_confidence | https://tech.eu/2026/12/01/newtwen-secures-eur75m-to-expand-its-twin-fabrica-platform-for-embedded-physical-ai/ |
 | Aries Global | 2026-12 | 382,980,000 | Undisclosed/Other | United Kingdom | Fintech › Payments | label_fallback | https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/ |
+| Re-Twin Energy | 2026-12 | 3,755,880 | Undisclosed/Other | Germany | Climate › Grid | label_low_confidence | https://tech.eu/2026/12/02/re-twin-energy-raises-eur45m-to-scale-its-flight-simulator-for-battery-storage/ |
+| Doubleword | 2026-12 | 180,000,000 | Undisclosed/Other | United Kingdom | Industry › Public | label_low_confidence | https://tech.eu/2026/12/02/doubleword-and-arondite-score-multi-million-pound-uk-government-contract-wins/ |
+| FoodMarble | 2026-12 | 6,826,567 | Undisclosed/Other | Ireland | Health › Digital | label_low_confidence | https://www.siliconrepublic.com/start-ups/dublin-digestive-health-tech-start-up-foodmarble-raises-8-9m |
+| 3Deus Dynamics | 2026-12 | 13,354,240 | Undisclosed/Other | France | Health › Digital | unconfirmed, label_fallback | https://www.maddyness.com/2026/12/02/3deus-dynamics-levee-fonds-sowefund/ |
+| LionVolt | 2026-12 | 25,873,840 | Series A | Netherlands | Defence & Space › Defence | label_fallback | https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing/ |
 
 ## Published, but worth a glance
 
@@ -155,3 +160,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | VVS | 2026-11 | amount not disclosed |
 | Now Vision | 2026-11 | country read from the text by the AI: check it |
 | BugBiome | 2026-11 | country read from the text by the AI: check it |
+| Runes Studio | 2026-12 | country read from the text by the AI: check it |
+| BiVictriX Therapeutics | 2026-12 | country read from the text by the AI: check it |
+| Tolergyx | 2026-12 | country read from the text by the AI: check it |
