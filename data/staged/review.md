@@ -163,3 +163,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Runes Studio | 2026-12 | country read from the text by the AI: check it |
 | BiVictriX Therapeutics | 2026-12 | country read from the text by the AI: check it |
 | Tolergyx | 2026-12 | country read from the text by the AI: check it |
+| planqc | 2026-12 | country read from the text by the AI: check it |
+| Olivaw | 2026-12 | amount not disclosed |
+| Hiverge | 2026-12 | shares a name with another company |
