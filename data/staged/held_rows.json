@@ -859,5 +859,67 @@
    "label_fallback"
   ],
   "approved": false
+ },
+ {
+  "name": "Fahrengold",
+  "desc": "Luxury car garages with integrated security technology",
+  "month": "2026-12",
+  "country": "Germany",
+  "amount": null,
+  "round": "Series A",
+  "investors": "",
+  "sector": "Consumer",
+  "use": "",
+  "url": "https://www.trendingtopics.eu/fahrengold-series-a-sicherheitstechnik/",
+  "category": "Consumer",
+  "sub": "Apps",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "Luxury car garages with integrated security technology",
+  "blurb_src": "llm",
+  "country_src": "text",
+  "amount_native": null,
+  "currency": null,
+  "fx_rate": null,
+  "fx_final": null,
+  "source_entry": "5069678e45face38",
+  "issue_date": "2026-12-07",
+  "flags": [
+   "amount_vague",
+   "label_low_confidence"
+  ],
+  "approved": false
+ },
+ {
+  "name": "Fractile",
+  "desc": "Specialised AI chip designs sold under UK government contracts",
+  "month": "2026-12",
+  "country": "United Kingdom",
+  "amount": 146800000,
+  "round": "Undisclosed/Other",
+  "investors": "",
+  "sector": "Deep Tech",
+  "use": "",
+  "url": "https://techfundingnews.com/uk-government-146-8m-ai-chips-fractile-olix-lumai/",
+  "category": "Deep Tech",
+  "sub": "Chips",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "Specialised AI chip designs sold under UK government contracts",
+  "blurb_src": "llm",
+  "country_src": "text",
+  "amount_native": 146800000.0,
+  "currency": "GBP",
+  "fx_rate": 1.0,
+  "fx_final": true,
+  "source_entry": "eb94ca930ca9001b",
+  "issue_date": "2026-12-07",
+  "flags": [
+   "round_guessed",
+   "possible_duplicate"
+  ],
+  "approved": false
  }
 ]

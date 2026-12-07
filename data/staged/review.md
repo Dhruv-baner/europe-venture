@@ -33,6 +33,8 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | FoodMarble | 2026-12 | 6,826,567 | Undisclosed/Other | Ireland | Health › Digital | label_low_confidence | https://www.siliconrepublic.com/start-ups/dublin-digestive-health-tech-start-up-foodmarble-raises-8-9m |
 | 3Deus Dynamics | 2026-12 | 13,354,240 | Undisclosed/Other | France | Health › Digital | unconfirmed, label_fallback | https://www.maddyness.com/2026/12/02/3deus-dynamics-levee-fonds-sowefund/ |
 | LionVolt | 2026-12 | 25,873,840 | Series A | Netherlands | Defence & Space › Defence | label_fallback | https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing/ |
+| Fahrengold | 2026-12 | – | Series A | Germany | Consumer › Apps | label_low_confidence | https://www.trendingtopics.eu/fahrengold-series-a-sicherheitstechnik/ |
+| Fractile | 2026-12 | 146,800,000 | Undisclosed/Other | United Kingdom | Deep Tech › Chips | possible_duplicate | https://techfundingnews.com/uk-government-146-8m-ai-chips-fractile-olix-lumai/ |
 
 ## Published, but worth a glance
 
