@@ -35,6 +35,7 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | LionVolt | 2026-12 | 25,873,840 | Series A | Netherlands | Defence & Space › Defence | label_fallback | https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing/ |
 | Fahrengold | 2026-12 | – | Series A | Germany | Consumer › Apps | label_low_confidence | https://www.trendingtopics.eu/fahrengold-series-a-sicherheitstechnik/ |
 | Fractile | 2026-12 | 146,800,000 | Undisclosed/Other | United Kingdom | Deep Tech › Chips | possible_duplicate | https://techfundingnews.com/uk-government-146-8m-ai-chips-fractile-olix-lumai/ |
+| Legora | 2026-12 | 15,388,340 | Undisclosed/Other | Sweden | Enterprise › Legal | possible_duplicate | https://tech.eu/2026/12/07/bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-harvey/ |
 
 ## Published, but worth a glance
 
@@ -168,3 +169,5 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | planqc | 2026-12 | country read from the text by the AI: check it |
 | Olivaw | 2026-12 | amount not disclosed |
 | Hiverge | 2026-12 | shares a name with another company |
+| Nyon Connect | 2026-12 | country read from the text by the AI: check it |
+| Sky Spy | 2026-12 | country unknown |

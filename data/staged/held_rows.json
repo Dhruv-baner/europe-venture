@@ -921,5 +921,37 @@
    "possible_duplicate"
   ],
   "approved": false
+ },
+ {
+  "name": "Legora",
+  "desc": "Legal AI platform for law firms and in-house legal teams",
+  "month": "2026-12",
+  "country": "Sweden",
+  "amount": 15388340,
+  "round": "Undisclosed/Other",
+  "investors": "",
+  "sector": "AI and Software",
+  "use": "",
+  "url": "https://tech.eu/2026/12/07/bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-harvey/",
+  "category": "Enterprise",
+  "sub": "Legal",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "Legal AI platform for law firms and in-house legal teams",
+  "blurb_src": "llm",
+  "country_src": "text",
+  "amount_native": 20000000.0,
+  "currency": "USD",
+  "fx_rate": 0.769417,
+  "fx_final": false,
+  "source_entry": "b80e083887f9673d",
+  "issue_date": "2026-12-08",
+  "flags": [
+   "fx_provisional",
+   "round_guessed",
+   "possible_duplicate"
+  ],
+  "approved": false
  }
 ]
