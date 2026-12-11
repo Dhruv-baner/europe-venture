@@ -171,3 +171,7 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Hiverge | 2026-12 | shares a name with another company |
 | Nyon Connect | 2026-12 | country read from the text by the AI: check it |
 | Sky Spy | 2026-12 | country unknown |
+| TRONITY | 2026-12 | amount not disclosed |
+| Trame Labs | 2026-12 | country read from the text by the AI: check it |
+| TasteRay | 2026-12 | amount not disclosed |
+| LatentWorlds | 2026-12 | country unknown |
