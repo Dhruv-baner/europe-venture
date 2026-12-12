@@ -953,5 +953,67 @@
    "possible_duplicate"
   ],
   "approved": false
+ },
+ {
+  "name": "MINML",
+  "desc": "AI-led mineral exploration company drilling its own projects",
+  "month": "2026-12",
+  "country": "United Kingdom",
+  "amount": 6923196,
+  "round": "Seed",
+  "investors": "",
+  "sector": "Climate Tech",
+  "use": "",
+  "url": "https://tech.eu/2026/12/10/minml-lands-9m-to-turn-overlooked-geological-data-into-mineral-discoveries/",
+  "category": "Climate",
+  "sub": "Materials",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "AI-led mineral exploration company drilling its own projects",
+  "blurb_src": "llm",
+  "country_src": "text",
+  "amount_native": 9000000.0,
+  "currency": "USD",
+  "fx_rate": 0.769244,
+  "fx_final": false,
+  "source_entry": "c58a313d314d156a",
+  "issue_date": "2026-12-11",
+  "flags": [
+   "fx_provisional",
+   "label_low_confidence"
+  ],
+  "approved": false
+ },
+ {
+  "name": "Gojiberry",
+  "desc": "Paris-based Gojiberry raised $4M seed for its AI sales agent",
+  "month": "2026-12",
+  "country": "France",
+  "amount": 3076976,
+  "round": "Seed",
+  "investors": "",
+  "sector": "AI and Software",
+  "use": "",
+  "url": "https://tech.eu/2026/12/10/from-prospecting-to-revenue-y-combinator-backed-gojiberry-raises-4m-for-ai-powered-sales/",
+  "category": "Enterprise",
+  "sub": "Productivity",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "Paris-based Gojiberry raised $4M seed for its AI sales agent",
+  "blurb_src": "rules",
+  "country_src": "text",
+  "amount_native": 4000000.0,
+  "currency": "USD",
+  "fx_rate": 0.769244,
+  "fx_final": false,
+  "source_entry": "dcae6dd337b62ff9",
+  "issue_date": "2026-12-11",
+  "flags": [
+   "fx_provisional",
+   "label_fallback"
+  ],
+  "approved": false
  }
 ]

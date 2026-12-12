@@ -36,15 +36,13 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Fahrengold | 2026-12 | – | Series A | Germany | Consumer › Apps | label_low_confidence | https://www.trendingtopics.eu/fahrengold-series-a-sicherheitstechnik/ |
 | Fractile | 2026-12 | 146,800,000 | Undisclosed/Other | United Kingdom | Deep Tech › Chips | possible_duplicate | https://techfundingnews.com/uk-government-146-8m-ai-chips-fractile-olix-lumai/ |
 | Legora | 2026-12 | 15,388,340 | Undisclosed/Other | Sweden | Enterprise › Legal | possible_duplicate | https://tech.eu/2026/12/07/bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-harvey/ |
+| MINML | 2026-12 | 6,923,196 | Seed | United Kingdom | Climate › Materials | label_low_confidence | https://tech.eu/2026/12/10/minml-lands-9m-to-turn-overlooked-geological-data-into-mineral-discoveries/ |
+| Gojiberry | 2026-12 | 3,076,976 | Seed | France | Enterprise › Productivity | label_fallback | https://tech.eu/2026/12/10/from-prospecting-to-revenue-y-combinator-backed-gojiberry-raises-4m-for-ai-powered-sales/ |
 
 ## Published, but worth a glance
 
 | Company | Month | Note |
 |---|---|---|
-| Nevis | 2026-10 | country unknown |
-| Epoch | 2026-10 | country unknown, shares a name with another company |
-| Nous | 2026-10 | country unknown, shares a name with another company |
-| CHD | 2026-10 | country unknown |
 | Querio | 2026-10 | country unknown |
 | Lette | 2026-10 | country unknown |
 | Cortas | 2026-10 | country unknown |
