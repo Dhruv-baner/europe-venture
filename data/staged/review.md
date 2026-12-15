@@ -38,29 +38,12 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Legora | 2026-12 | 15,388,340 | Undisclosed/Other | Sweden | Enterprise › Legal | possible_duplicate | https://tech.eu/2026/12/07/bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-harvey/ |
 | MINML | 2026-12 | 6,923,196 | Seed | United Kingdom | Climate › Materials | label_low_confidence | https://tech.eu/2026/12/10/minml-lands-9m-to-turn-overlooked-geological-data-into-mineral-discoveries/ |
 | Gojiberry | 2026-12 | 3,076,976 | Seed | France | Enterprise › Productivity | label_fallback | https://tech.eu/2026/12/10/from-prospecting-to-revenue-y-combinator-backed-gojiberry-raises-4m-for-ai-powered-sales/ |
+| Nexus Additive | 2026-12 | 3,542,005 | Seed | United Kingdom | Enterprise › Productivity | label_fallback | https://www.metal-am.com/nexus-additive-raises-4-6-million-for-ai-powered-metal-am-quality-assurance |
 
 ## Published, but worth a glance
 
 | Company | Month | Note |
 |---|---|---|
-| Querio | 2026-10 | country unknown |
-| Lette | 2026-10 | country unknown |
-| Cortas | 2026-10 | country unknown |
-| Agora Labs | 2026-10 | country unknown |
-| Impress | 2026-10 | country unknown |
-| Magic Vision | 2026-10 | country unknown |
-| Autofixer | 2026-10 | country unknown |
-| StrollMe | 2026-10 | country unknown |
-| MuRay | 2026-10 | country unknown |
-| Pixel Systems | 2026-10 | country unknown |
-| FLTRD | 2026-10 | country unknown |
-| i23 | 2026-10 | country unknown |
-| Fronted | 2026-10 | country unknown |
-| KineDB | 2026-10 | country unknown |
-| VUSE XR | 2026-10 | country unknown |
-| Braid | 2026-10 | country unknown |
-| Ravical | 2026-10 | country unknown |
-| ALLOX | 2026-10 | country unknown |
 | PaperFoam | 2026-10 | country unknown |
 | Ares Intelligence | 2026-11 | country unknown |
 | Prismus | 2026-10 | country unknown |

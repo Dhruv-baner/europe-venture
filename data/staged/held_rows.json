@@ -1015,5 +1015,36 @@
    "label_fallback"
   ],
   "approved": false
+ },
+ {
+  "name": "Nexus Additive",
+  "desc": "London-based Nexus Additive raised $4.6M seed for its AI that",
+  "month": "2026-12",
+  "country": "United Kingdom",
+  "amount": 3542005,
+  "round": "Seed",
+  "investors": "",
+  "sector": "AI and Software",
+  "use": "",
+  "url": "https://www.metal-am.com/nexus-additive-raises-4-6-million-for-ai-powered-metal-am-quality-assurance",
+  "category": "Enterprise",
+  "sub": "Productivity",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "London-based Nexus Additive raised $4.6M seed for its AI that",
+  "blurb_src": "rules",
+  "country_src": "text",
+  "amount_native": 4600000.0,
+  "currency": "USD",
+  "fx_rate": 0.770001,
+  "fx_final": false,
+  "source_entry": "93e64d014d63e76f",
+  "issue_date": "2026-12-14",
+  "flags": [
+   "fx_provisional",
+   "label_fallback"
+  ],
+  "approved": false
  }
 ]
