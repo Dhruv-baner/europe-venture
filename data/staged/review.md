@@ -39,6 +39,8 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | MINML | 2026-12 | 6,923,196 | Seed | United Kingdom | Climate › Materials | label_low_confidence | https://tech.eu/2026/12/10/minml-lands-9m-to-turn-overlooked-geological-data-into-mineral-discoveries/ |
 | Gojiberry | 2026-12 | 3,076,976 | Seed | France | Enterprise › Productivity | label_fallback | https://tech.eu/2026/12/10/from-prospecting-to-revenue-y-combinator-backed-gojiberry-raises-4m-for-ai-powered-sales/ |
 | Nexus Additive | 2026-12 | 3,542,005 | Seed | United Kingdom | Enterprise › Productivity | label_fallback | https://www.metal-am.com/nexus-additive-raises-4-6-million-for-ai-powered-metal-am-quality-assurance |
+| Mistral AI | 2026-12 | 191,276,372 | Debt Financing | France | AI Infra › Models | possible_duplicate | https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing |
+| Blackshark.ai | 2026-12 | 19,298,725 | Undisclosed/Other | Austria | Defence & Space › Defence | label_fallback | https://www.trendingtopics.eu/blackshark-ai-25-million-sec-filing/ |
 
 ## Published, but worth a glance
 
@@ -156,3 +158,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Trame Labs | 2026-12 | country read from the text by the AI: check it |
 | TasteRay | 2026-12 | amount not disclosed |
 | LatentWorlds | 2026-12 | country unknown |
+| iSEE | 2026-12 | country unknown |
+| assemblean | 2026-12 | country read from the text by the AI: check it |
+| HyperHeat | 2026-12 | amount not disclosed, country read from the text by the AI: check it |

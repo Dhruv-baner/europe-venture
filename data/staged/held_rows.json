@@ -1046,5 +1046,68 @@
    "label_fallback"
   ],
   "approved": false
+ },
+ {
+  "name": "Mistral AI",
+  "desc": "Foundation AI models for businesses and developers",
+  "month": "2026-12",
+  "country": "France",
+  "amount": 191276372,
+  "round": "Debt Financing",
+  "investors": "",
+  "sector": "AI and Software",
+  "use": "",
+  "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing",
+  "category": "AI Infra",
+  "sub": "Models",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "Foundation AI models for businesses and developers",
+  "blurb_src": "llm",
+  "country_src": "text",
+  "amount_native": 229000000.0,
+  "currency": "EUR",
+  "fx_rate": 0.835268,
+  "fx_final": false,
+  "source_entry": "1075bbe68ce0830c",
+  "issue_date": "2026-12-16",
+  "flags": [
+   "fx_provisional",
+   "possible_duplicate"
+  ],
+  "approved": false
+ },
+ {
+  "name": "Blackshark.ai",
+  "desc": "Graz-based Blackshark.ai raised $25M for its AI that builds 3D",
+  "month": "2026-12",
+  "country": "Austria",
+  "amount": 19298725,
+  "round": "Undisclosed/Other",
+  "investors": "",
+  "sector": "Defence",
+  "use": "",
+  "url": "https://www.trendingtopics.eu/blackshark-ai-25-million-sec-filing/",
+  "category": "Defence & Space",
+  "sub": "Defence",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "Graz-based Blackshark.ai raised $25M for its AI that builds 3D",
+  "blurb_src": "rules",
+  "country_src": "text",
+  "amount_native": 25000000.0,
+  "currency": "USD",
+  "fx_rate": 0.771949,
+  "fx_final": false,
+  "source_entry": "b40fdec0f27e4b41",
+  "issue_date": "2026-12-16",
+  "flags": [
+   "fx_provisional",
+   "round_guessed",
+   "label_fallback"
+  ],
+  "approved": false
  }
 ]
