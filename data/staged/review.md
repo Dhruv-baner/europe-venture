@@ -161,3 +161,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | iSEE | 2026-12 | country unknown |
 | assemblean | 2026-12 | country read from the text by the AI: check it |
 | HyperHeat | 2026-12 | amount not disclosed, country read from the text by the AI: check it |
+| Nocla | 2026-12 | country unknown |
+| MemStera | 2026-12 | country read from the text by the AI: check it |
+| AI Clearing | 2026-12 | country unknown |
