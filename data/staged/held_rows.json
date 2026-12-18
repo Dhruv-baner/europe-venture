@@ -1109,5 +1109,36 @@
    "label_fallback"
   ],
   "approved": false
+ },
+ {
+  "name": "Raven Controls",
+  "desc": "Software platform for live event operations",
+  "month": "2026-12",
+  "country": "United Kingdom",
+  "amount": null,
+  "round": "Strategic Investment",
+  "investors": "US",
+  "sector": "AI and Software",
+  "use": "",
+  "url": "https://businesscloud.co.uk/news/glasgows-raven-controls-lands-strategic-us-investment/",
+  "category": "Industry",
+  "sub": "Retail",
+  "customer": "",
+  "ai": "",
+  "conf": "review",
+  "blurb": "Software platform for live event operations",
+  "blurb_src": "llm",
+  "country_src": "url",
+  "amount_native": null,
+  "currency": null,
+  "fx_rate": null,
+  "fx_final": null,
+  "source_entry": "e2d928410aead561",
+  "issue_date": "2026-12-18",
+  "flags": [
+   "amount_missing",
+   "label_low_confidence"
+  ],
+  "approved": false
  }
 ]

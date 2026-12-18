@@ -41,14 +41,12 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Nexus Additive | 2026-12 | 3,542,005 | Seed | United Kingdom | Enterprise › Productivity | label_fallback | https://www.metal-am.com/nexus-additive-raises-4-6-million-for-ai-powered-metal-am-quality-assurance |
 | Mistral AI | 2026-12 | 191,276,372 | Debt Financing | France | AI Infra › Models | possible_duplicate | https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing |
 | Blackshark.ai | 2026-12 | 19,298,725 | Undisclosed/Other | Austria | Defence & Space › Defence | label_fallback | https://www.trendingtopics.eu/blackshark-ai-25-million-sec-filing/ |
+| Raven Controls | 2026-12 | – | Strategic Investment | United Kingdom | Industry › Retail | label_low_confidence | https://businesscloud.co.uk/news/glasgows-raven-controls-lands-strategic-us-investment/ |
 
 ## Published, but worth a glance
 
 | Company | Month | Note |
 |---|---|---|
-| PaperFoam | 2026-10 | country unknown |
-| Ares Intelligence | 2026-11 | country unknown |
-| Prismus | 2026-10 | country unknown |
 | Sortrace | 2026-11 | country unknown |
 | Marble Cognition | 2026-11 | shares a name with another company |
 | Roleo | 2026-11 | country unknown |
@@ -164,3 +162,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | Nocla | 2026-12 | country unknown |
 | MemStera | 2026-12 | country read from the text by the AI: check it |
 | AI Clearing | 2026-12 | country unknown |
+| BYOHM | 2026-12 | country read from the text by the AI: check it |
+| Vertical | 2026-12 | shares a name with another company |
+| Solar Materials | 2026-12 | country read from the text by the AI: check it |
