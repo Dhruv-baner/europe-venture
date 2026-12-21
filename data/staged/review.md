@@ -47,22 +47,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 
 | Company | Month | Note |
 |---|---|---|
-| Sortrace | 2026-11 | country unknown |
-| Marble Cognition | 2026-11 | shares a name with another company |
-| Roleo | 2026-11 | country unknown |
-| Hypersonica | 2026-11 | country unknown |
-| Vitroscope | 2026-11 | country unknown |
-| CyberKord | 2026-11 | country unknown |
-| Conlio | 2026-11 | country unknown |
-| Tumbleweed | 2026-11 | country unknown |
-| Quint Computing | 2026-11 | country unknown |
-| Lazzaro One | 2026-11 | country unknown |
-| Pliant | 2026-11 | country unknown |
-| Return | 2026-11 | country unknown |
-| Hardt Hyperloop | 2026-11 | amount not disclosed |
-| Titan OS | 2026-11 | country unknown |
-| bit.bio | 2026-11 | country unknown |
-| Supa | 2026-11 | country unknown |
 | Nayara | 2026-11 | country unknown |
 | Mindmax | 2026-11 | country unknown |
 | Claimlane | 2026-11 | country unknown |
@@ -165,3 +149,4 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 | BYOHM | 2026-12 | country read from the text by the AI: check it |
 | Vertical | 2026-12 | shares a name with another company |
 | Solar Materials | 2026-12 | country read from the text by the AI: check it |
+| Case45 | 2026-12 | country read from the text by the AI: check it |
