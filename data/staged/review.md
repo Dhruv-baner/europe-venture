@@ -47,10 +47,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 
 | Company | Month | Note |
 |---|---|---|
-| Nayara | 2026-11 | country unknown |
-| Mindmax | 2026-11 | country unknown |
-| Claimlane | 2026-11 | country unknown |
-| Potential Sciences | 2026-11 | country unknown, amount not disclosed |
 | Bioliberty | 2026-11 | country unknown |
 | Candi Solar | 2026-11 | country unknown |
 | MucoLife Therapeutics | 2026-11 | country unknown |
