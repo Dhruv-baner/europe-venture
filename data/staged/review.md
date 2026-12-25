@@ -47,9 +47,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 
 | Company | Month | Note |
 |---|---|---|
-| Bioliberty | 2026-11 | country unknown |
-| Candi Solar | 2026-11 | country unknown |
-| MucoLife Therapeutics | 2026-11 | country unknown |
 | Seva Money | 2026-11 | country unknown |
 | Vale Biolabs | 2026-11 | country unknown |
 | SRTD Biotech | 2026-11 | country unknown |
