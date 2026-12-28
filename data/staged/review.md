@@ -47,25 +47,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 
 | Company | Month | Note |
 |---|---|---|
-| Seva Money | 2026-11 | country unknown |
-| Vale Biolabs | 2026-11 | country unknown |
-| SRTD Biotech | 2026-11 | country unknown |
-| Crowd Threat | 2026-11 | country unknown |
-| Onodrim Industries | 2026-11 | country unknown |
-| Zilch | 2026-11 | country unknown |
-| Light Frame | 2026-11 | country unknown |
-| Valkyrie Dynamics | 2026-11 | country unknown |
-| PORT | 2026-11 | country unknown |
-| Hedepy | 2026-11 | country unknown |
-| Tendrils Compute | 2026-11 | country unknown |
-| Numina | 2026-11 | country unknown |
-| Hiverge | 2026-11 | country unknown |
-| Agent F | 2026-11 | country unknown |
-| Ancep | 2026-11 | country unknown |
-| Danish Centre for AI Innovation | 2026-11 | country unknown |
-| Tano | 2026-11 | country unknown |
-| Planky | 2026-11 | country unknown |
-| Anorak | 2026-11 | country unknown |
 | Nebuly | 2026-11 | country unknown |
 | Biomatter | 2026-11 | country unknown |
 | SE3 | 2026-11 | country unknown |
