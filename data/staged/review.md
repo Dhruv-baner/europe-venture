@@ -47,14 +47,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 
 | Company | Month | Note |
 |---|---|---|
-| Nebuly | 2026-11 | country unknown |
-| Biomatter | 2026-11 | country unknown |
-| SE3 | 2026-11 | country unknown |
-| Agile Robots | 2026-11 | country unknown |
-| UFORCE | 2026-11 | shares a name with another company |
-| Orakl Oncology | 2026-11 | country unknown |
-| Griffin | 2026-11 | country unknown |
-| Gama | 2026-11 | country unknown |
 | Pro Climbing League | 2026-11 | country unknown |
 | Valeria | 2026-11 | country unknown, shares a name with another company |
 | Daisytuner | 2026-11 | country unknown |
