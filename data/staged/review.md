@@ -47,7 +47,6 @@ Rows held back need a decision. To publish one: edit `data/staged/held_rows.json
 
 | Company | Month | Note |
 |---|---|---|
-| Pro Climbing League | 2026-11 | country unknown |
 | Valeria | 2026-11 | country unknown, shares a name with another company |
 | Daisytuner | 2026-11 | country unknown |
 | Alecto | 2026-11 | country unknown |
